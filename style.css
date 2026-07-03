@@ -1,0 +1,270 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    list-style: none;
+    text-decoration: none;
+}
+
+body {}
+
+/* HEADER */
+
+header {
+    width: 100%;
+    background: #000;
+}
+
+.navbar {
+    width: 90%;
+    margin: auto;
+    height: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo h1 {
+    color: white;
+    font-size: 34px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 50px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    transition: .3s;
+}
+
+.nav-links a:hover {
+    color: #76B900;
+}
+
+.search-box {
+    width: 290px;
+    height: 45px;
+    background: white;
+    display: flex;
+}
+
+.search-box input {
+    width: 100%;
+    border: none;
+    outline: none;
+    padding-left: 15px;
+    font-size: 17px;
+}
+
+.search-box button {
+    width: 55px;
+    border: none;
+    background: white;
+    cursor: pointer;
+}
+
+.search-box img {
+    width: 22px;
+}
+
+/* HERO */
+
+.hero {
+    width: 100%;
+    height: 420px;
+    background: url("hero.jpg");
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.hero-text {
+    position: absolute;
+    left: 60px;
+    top: 80px;
+}
+
+.hero-text h1 {
+    color: white;
+    font-size: 58px;
+    line-height: 70px;
+}
+
+.buy {
+    margin-top: 50px;
+    width: 120px;
+    height: 55px;
+    background: #76B900;
+    border: none;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.buy:hover {
+    background: #95d600;
+}
+
+.dotes {
+    position: absolute;
+    left: 50%;
+    top: 85vh;
+    transform: translateX(-50%);
+}
+
+
+
+.gaming {
+    width: 100%;
+    height: 300px;
+    background: url("102b717c54f394b07d03f7a261f2bb7247bc2c7f.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+
+    padding-top: 60px;
+}
+
+.gaming h1 {
+    color: white;
+    font-size: 70px;
+    font-weight: bold;
+}
+
+.gamj {
+    font-size: 48px;
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    width: 290px;
+    height: 302px;
+    box-shadow: 1px 8px 10px black;
+    margin-top: 30px;
+}
+
+.ota {
+    margin-top: 40px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.nout {
+    width: 290px;
+    height: 302px;
+    box-shadow: 1px 8px 10px black;
+    margin-top: 30px;
+}
+
+.hamma {
+    width: 178px;
+    height: 44px;
+    font-size: 18px;
+    margin-left: 20px;
+    margin-top: 25px;
+    position: relative;
+    left: 50px;
+}
+.hammma {
+    color: black;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 25px;
+}
+.fort {
+    width: 290px;
+    height: 302px;
+    box-shadow: 1px 8px 10px black;
+    margin-top: 30px;
+}
+.pult {
+    width: 290px;
+    height: 302px;
+    box-shadow: 1px 8px 10px black;
+    margin-top: 30px;
+}
+.kadr {
+    width: 290px;
+    height: 302px;
+    box-shadow: 1px 8px 10px black;
+    margin-top: 30px;
+}
+.vidia {
+    width: 290px;
+    height: 302px;
+    box-shadow: 1px 8px 10px black;
+    margin-top: 30px;
+}
+.r {
+    width: 290px;
+    height: 302px;
+    box-shadow: 1px 8px 10px black;
+    margin-top: 30px;
+}
+.z {
+    width: 290px;
+    height: 302px;
+    box-shadow: 1px 8px 10px black;
+    margin-top: 30px;
+}
+.buva {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 70px;
+}
+.gamk {
+    font-size: 48px;
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    top: 36px;
+}
+.katta {
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 65px;
+   
+}
+.ron h1 {
+    font-size: 49px;
+    color: #67B900;
+}
+.ron p {
+    font-size: 18px;
+    margin-top: 35px;
+
+}
+.ron button {
+    width: 233px;
+    height: 62px;
+    background-color: #76B900;
+    text-align: center;
+    font-size: 18px;
+    margin-top: 36px;
+}
+footer{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 80px;
+}
+footer p{
+    color: #666666;
+    font-size: 18px;
+}
